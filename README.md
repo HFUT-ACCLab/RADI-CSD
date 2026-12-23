@@ -47,7 +47,7 @@ The import path must point to this checkout. Dependencies include those in `LLaM
 
 Processed splits are included. See [data format and split sizes](docs/DATA.md).
 
-In each teacher extraction script, set `MODEL_PATH`, `DATA_PATH`, and `OUTPUT_DIR`. Use the English script for MT-CSD and the Chinese script for C-MTCSD. Each invocation processes one target's training split. Correct the Chinese JSON example as described in [configuration setup](docs/CONFIGURATION.md).
+In each teacher extraction script, set `MODEL_PATH`, `DATA_PATH`, and `OUTPUT_DIR`. Use the English script for MT-CSD and the Chinese script for C-MTCSD. Each invocation processes one target's training split.
 
 ```bash
 # Run from the repository root; choose available GPUs.
