@@ -21,7 +21,7 @@ preprocessing_num_workers: 8
 remove_unused_columns: false
 additional_target: proj_step_1,proj_step_2,proj_step_3,proj_answer
 
-kd_dir: "./datasets/C-MTCSD/teacher_extract_two/Non-marriage Doctrine/teacher_samples"
+kd_dir: "./datasets/C-MTCSD/teacher_extract_two/Non-marriage Doctrine_2/teacher_samples"
 ### output
 output_dir: ./result_save/C-MTCSD/Non-marriage Doctrine/qwen3_noInstance_LK-local-multi-layers-SPKD-dual-topKL_instruct_prompt_1_CFF1024_0402_seed42/
 logging_steps: 10
