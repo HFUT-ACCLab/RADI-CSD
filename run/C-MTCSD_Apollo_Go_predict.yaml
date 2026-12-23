@@ -10,7 +10,7 @@ finetuning_type: lora
 
 ### dataset
 eval_dataset: Apollo Go_test
-dataset_dir:path/to/datasets/
+dataset_dir: path/to/datasets/
 template: qwen3
 enable_thinking: false
 cutoff_len: 1024
