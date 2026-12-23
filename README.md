@@ -8,7 +8,7 @@ RADI uses a structured teacher prompt to analyze a conversation in three stages.
 
 This repository contains the target-specific training and evaluation pipeline for MT-CSD and C-MTCSD: processed train/dev/test splits, English and Chinese teacher extraction scripts, a modified LLaMA-Factory checkout, and training/prediction configurations for ten targets. The main entry point is `run/train_eval.sh`.
 
-**Release status:** the supplied configurations still require path corrections and two prediction YAML syntax fixes. Complete [configuration setup](docs/CONFIGURATION.md) before running. Teacher caches and model weights are not bundled. This package does not provide launchers for all paper analyses, such as cross-target evaluation, inference efficiency, or representation visualization.
+**Release status:** Complete [configuration setup](docs/CONFIGURATION.md) before running. Teacher caches and model weights are not bundled. This package does not provide launchers for all paper analyses, such as cross-target evaluation, inference efficiency, or representation visualization.
 
 ## Repository structure
 
