@@ -13,7 +13,7 @@ model_name_or_path: /models/Qwen3-8B
 dataset: Biden_train
 eval_dataset: Biden_eval
 dataset_dir: /home/user/RADI/datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct/Biden
-kd_dir: /home/user/RADI/datasets/MT-CSD/teacher_extract_tagged/Biden/teacher_samples
+kd_dir: /home/user/RADI/datasets/MT-CSD/teacher_extract_two/Biden_2/teacher_samples
 output_dir: /home/user/RADI/result_save/MT-CSD/Biden/radi_seed42
 ```
 
