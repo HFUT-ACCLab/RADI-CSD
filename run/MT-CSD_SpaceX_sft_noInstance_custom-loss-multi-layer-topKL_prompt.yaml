@@ -11,7 +11,7 @@ lora_target: all
 
 ### dataset
 dataset: SpaceX_train
-dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_prompt_1_0428/SpaceX
+dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_prompt/SpaceX
 template: qwen3
 enable_thinking: false
 cutoff_len: 1024

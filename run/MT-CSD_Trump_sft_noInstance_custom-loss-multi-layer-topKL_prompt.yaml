@@ -10,7 +10,7 @@ lora_target: all
 
 ### dataset
 dataset: Trump_train
-dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_prompt_1_0428/Trump
+dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_prompt/Trump
 template: qwen3
 enable_thinking: false
 cutoff_len: 1024
