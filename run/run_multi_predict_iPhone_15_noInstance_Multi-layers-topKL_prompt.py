@@ -15,7 +15,7 @@ root_dir = "path/to"
 # check_point保存路径
 check_points_dir = "./result_save/C-MTCSD/iPhone 15/qwen3_noInstance_LK-local-multi-layers-SPKD-dual-topKL_instruct_prompt_1_CFF1024_0402_seed42/"
 # 数据路径
-dataset_dir = root_dir + "/datasets/C-MTCSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_0522/iPhone 15"
+dataset_dir = root_dir + "/datasets/C-MTCSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct/iPhone 15"
 # 预测保存路径
 output_dir = "./result_save/predict/Qwen3-8B_C-MTCSD_iPhone_15_noInstance_LK-local-multi-layers-SPKD-dual-topKL_instruct_prompt_1_CFF1024_0402_seed42"
 

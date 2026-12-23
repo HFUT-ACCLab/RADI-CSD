@@ -15,7 +15,7 @@ root_dir = "path/to"
 # check_point保存路径
 check_points_dir = "./result_save/C-MTCSD/Pre-made Meals/qwen3_noInstance_LK-local-multi-layers-SPKD-dual-topKL_instruct_prompt_1_CFF1024_0402_seed42/"
 # 数据路径
-dataset_dir = root_dir + "/datasets/C-MTCSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_0522/Pre-made Meals"
+dataset_dir = root_dir + "/datasets/C-MTCSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct/Pre-made Meals"
 # 预测保存路径
 output_dir = "./result_save/predict/Qwen3-8B_C-MTCSD_Pre-made_Meals_noInstance_LK-local-multi-layers-SPKD-dual-topKL_instruct_prompt_1_CFF1024_0402_seed42_1112"
 
