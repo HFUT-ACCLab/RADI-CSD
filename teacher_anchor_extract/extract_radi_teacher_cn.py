@@ -977,7 +977,7 @@ def build_prompt_from_sample(sample, tokenizer):
 所需输出结构：
 
 {
-"Reasoning": "<STEP_1>...<STEP_END><STEP_2>...<STEP_END><STEP_3>...<STEP_END>"，
+"Reasoning": "<STEP_1>...<STEP_END><STEP_2>...<STEP_END><STEP_3>...<STEP_END>",
 "Stance": "favor"}
 
 
