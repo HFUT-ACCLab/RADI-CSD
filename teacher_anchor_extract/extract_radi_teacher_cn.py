@@ -872,7 +872,7 @@ DATA_PATH = (
 )
 
 OUTPUT_DIR = (
-    "path/to/datasets/C-MTCSD//teacher_extract_tagged/Apollo Go"
+    "path/to/datasets/C-MTCSD//teacher_extract_two/Apollo Go_2"
 )
 
 SAMPLE_SAVE_DIR = os.path.join(
@@ -977,11 +977,11 @@ def build_prompt_from_sample(sample, tokenizer):
 所需输出结构：
 
 {
-"Reasoning"：“<STEP_1>...<STEP_END><STEP_2>...<STEP_END><STEP_3>...<STEP_END>”，
-"Stance":"favor"}
+"Reasoning": "<STEP_1>...<STEP_END><STEP_2>...<STEP_END><STEP_3>...<STEP_END>"，
+"Stance": "favor"}
 
 
-立场值必须严格为以下之一：
+立场标签必须严格为以下之一：
 "favor"、"against"或"none"。"""
 
 

@@ -33,21 +33,7 @@ The prediction YAML must use the same student base model as training. Its data a
 
 ## Corrections required in the supplied archive
 
-1. **Prediction YAML syntax.** Fix missing spaces after mapping colons. In `run/MT-CSD_Biden_predict_qwen.yaml`, change `output_dir:path/to/result_save/` into `output_dir: path/to/result_save/`. In `run/C-MTCSD_Apollo_Go_predict.yaml`, fix `dataset_dir:path/to/datasets/` and inspect the remaining mappings. Replace placeholder values with the intended locations.
-2. **MT-CSD data directory names.** The supplied directory is `sft_addlabel_noInstance_CUSTOM-LOSS_instruct`. Several training YAMLs and prediction wrappers still refer to `sft_addlabel_noInstance_CUSTOM-LOSS_instruct_prompt_1_0428`; update them to the included directory.
-3. **Working directory.** `./datasets` inside a training configuration is resolved from the process working directory, not automatically from the repository root. With `cd run`, use absolute paths or `../datasets/...`.
-4. **SpaceX teacher cache.** Its training YAML currently points to `Tesla_2/teacher_samples`. Replace it with the cache generated from SpaceX training samples. Matching numeric IDs across targets does not make the caches interchangeable.
-5. **Teacher output/cache paths.** Teacher scripts write under `teacher_extract_tagged`, while training YAMLs still reference `teacher_extract_two/*_2`. Set `kd_dir` to the actual `OUTPUT_DIR/teacher_samples` of the same target.
-6. **Chinese prompt JSON.** Replace the example's full-width punctuation with standard JSON syntax:
-
-```json
-{
-  "Reasoning": "<STEP_1>...<STEP_END><STEP_2>...<STEP_END><STEP_3>...<STEP_END>",
-  "Stance": "favor"
-}
-```
-
-The label rules should consistently refer to `favor`, `against`, and `none`.
+1. **Working directory.** `./datasets` inside a training configuration is resolved from the process working directory, not automatically from the repository root. With `cd run`, use absolute paths or `../datasets/...`.
 
 ## Teacher extraction settings
 

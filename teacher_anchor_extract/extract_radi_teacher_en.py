@@ -872,7 +872,7 @@ DATA_PATH = (
 )
 
 OUTPUT_DIR = (
-    "path/to/datasets/MT-CSD/teacher_extract_tagged/Biden"
+    "path/to/datasets/MT-CSD/teacher_extract_two/Biden_2"
 )
 
 SAMPLE_SAVE_DIR = os.path.join(
