@@ -11,7 +11,7 @@ lora_target: all
 
 ### dataset
 dataset: Bitcoin_train
-dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_prompt/Bitcoin
+dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct/Bitcoin
 template: qwen3
 enable_thinking: false
 cutoff_len: 1024

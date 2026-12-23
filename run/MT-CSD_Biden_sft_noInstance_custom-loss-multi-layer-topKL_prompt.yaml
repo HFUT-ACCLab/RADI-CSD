@@ -12,7 +12,7 @@ lora_target: all
 
 ### dataset
 dataset: Biden_train
-dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct_prompt/Biden
+dataset_dir: ./datasets/MT-CSD/sft_addlabel_noInstance_CUSTOM-LOSS_instruct/Biden
 template: qwen3
 enable_thinking: false
 cutoff_len: 1024
